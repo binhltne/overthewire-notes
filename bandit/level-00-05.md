@@ -1,35 +1,35 @@
 # Bandit Level 0 ➔ Level 5
 
 ## Level 0 ➔ Level 1
-* **Mục tiêu:** Đăng nhập SSH vào server bằng user `bandit0` và tìm mật khẩu cho `bandit1` nằm trong file `readme`.
-* **Câu lệnh đã dùng:**
+* **Goal:** Log into the game  using SSH.
+* **Command used :**
   ```bash
   ssh bandit0@bandit.labs.overthewire.org -p 2220
   ls -la
   cat readme
   ```
 * **Password:** `********`
-* **Kiến thức rút ra:** Cách chỉ định cổng kết nối SSH bằng tham số `-p` và kiểm tra danh sách file trong thư mục hiện tại.
+* **Key takeaways:** Specify the SSH port with the `-p` and list file in the current.
 
 ---
 
 ## Level 1 ➔ Level 2
-* **Mục tiêu:** Đọc nội dung file có tên là dấu gạch ngang (`-`) nằm trong thư mục home.
-* **Câu lệnh đã dùng:**
+* **Goal:** Read the contents of the file named "-" in the home directory.
+* **Command used:**
   ```bash
-  # Dùng đường dẫn tương đối để tránh bash hiểu nhầm '-' là option của lệnh cat
+  # Use relative path to prevent bash from mistaking '-' for an option of the "cat" command.
   cat ./-
   ```
 * **Password:** `********`
-* **Kiến thức rút ra:** Các ký tự đặc biệt như `-` thường được shell hiểu là cờ (flag/argument). Để thao tác với file tên `-`, cần gọi kèm đường dẫn (`./-`) hoặc dùng dấu `--` (`cat -- -`).
+* **Key takeaways:** Special Characters like `-` are typically interpreted by the shell as flags  (flag/argument). To interact with a file named  `-`, specify its path (`./-`) or use `--` (`cat -- -`).
 
 ---
 
 ## Level 2 ➔ Level 3
-* **Mục tiêu:** *(Tự điền khi bạn chơi tới màn này)*
-* **Câu lệnh đã dùng:**
+* **Goal:** Read the contents of the file named "--" in the home directory.
+* **Command used:**
   ```bash
-  # Điền câu lệnh tại đây
+   cat ./--spaces\ in\ this\ filename--
   ```
 * **Password:** `********`
-* **Kiến thức rút ra:** *(Ghi chú ngắn gọn)*
+* **Kiến thức rút ra:** Space in filenames separate in the shell escape with \ or wrapped in quotes ("..." / '...').
