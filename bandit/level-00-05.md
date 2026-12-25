@@ -44,7 +44,7 @@
   ```
 * **Password:** `********`
 * **Key takeaways:** Hidden files(dotfiles) start with a dot(.) and are not shown by plain ls.
-  Use ls -la (-l for long listing, -a for all files including hidden ones) to spot them
+  Use ls -la (-l for long listing, -a for all files including hidden ones) to spot them.
 
 ---
 
@@ -58,7 +58,21 @@
   ```
 * **Password:** `********`
 * **Key takeaways:** File checks actual file types (such as ASCII text vs. binary data) regardless of file name or extension
-  Using ./-* matches dashed filenames in the current directory without letting the shell treat them as flags
+  Using ./-* matches dashed filenames in the current directory without letting the shell treat them as flags.
+---
+
+## Level 5 ➔ Level 6
+* **Goal:** Find a file somewhere under 'inhere' that is human-readable, exactly 1033 bytes in size, and not executable.
+* **Command used :**
+  ```bash
+  cd inhere
+  find . -type f -size 1033c ! executable
+  cat ./maybehere07/.file2
+  ```
+* **Password:** `********`
+* **Key takeaways:** Find searches recursively across nested directories using multiple filters at once.
+  -type f matches only regular files, -size 1033c matches an exact size in bytes (c), and ! executable excludes executable files.
+  Remember to use ls -la when browsing manually so you don't miss hidden files (dotfiles) like .file2
 ---
 
 
