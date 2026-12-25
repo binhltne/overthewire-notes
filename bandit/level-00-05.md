@@ -33,3 +33,31 @@
   ```
 * **Password:** `********`
 * **Kiến thức rút ra:** Space in filenames separate in the shell escape with \ or wrapped in quotes ("..." / '...').
+
+## Level 3 ➔ Level 4
+* **Goal:** Log into the game  using SSH.
+* **Command used :**
+  ```bash
+  ssh bandit0@bandit.labs.overthewire.org -p 2220
+  ls -la
+  cat readme
+  ```
+* **Password:** `********`
+* **Key takeaways:** Specify the SSH port with the `-p` and list file in the current.
+
+---
+
+## Level 4 ➔ Level 5
+* **Goal:** Log into the game  using SSH.
+* **Command used :**
+  ```bash
+  ssh bandit0@bandit.labs.overthewire.org -p 2220
+  ls -la
+  cat readme
+  ```
+* **Password:** `********`
+* **Key takeaways:** Specify the SSH port with the `-p` and list file in the current.
+
+---
+
+
