@@ -1,13 +1,16 @@
 # Bandit Level 6 ➔ Level 10
 
 ## Level 6 ➔ Level 7
-* **Mục tiêu:** Tìm file nằm rải rác trên toàn hệ thống (thuộc user `bandit7`, group `bandit6`, dung lượng 33 bytes).
-* **Câu lệnh đã dùng:**
+* **Goal:** Find a file somewhere on the server owned by user `bandit7`, group `bandit6`, and exactly 33 bytes in size.
+* **Command used:**
   ```bash
-  # Gợi ý: dùng find từ thư mục gốc (/) và lọc bỏ thông báo lỗi Permission denied (2>/dev/null)
+  find / -type f -user bandit7 -group bandit6 -size 33c 2>/dev/null
+  cat /var/dpkg/info/bandit7.password
   ```
 * **Password:** `********`
-* **Kiến thức rút ra:** Tìm kiếm nâng cao với `find` theo owner (`-user`), group (`-group`), kích thước (`-size`) và điều hướng luồng lỗi (`2>/dev/null`).
+* **Key takeaways:** Use `find /` to search across the entire filesystem starting from the root directory.
+  Filter by ownership with `-user` and `-group`, and exact byte size with `-size 33c`.
+  Append 2>/dev/null to discard `Permission denied` error messages (`stderr`) so the matching file path stands out cleanly.
 
 ---
 
