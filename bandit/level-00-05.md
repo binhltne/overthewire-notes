@@ -35,29 +35,30 @@
 * **Kiến thức rút ra:** Space in filenames separate in the shell escape with \ or wrapped in quotes ("..." / '...').
 
 ## Level 3 ➔ Level 4
-* **Goal:** Log into the game  using SSH.
+* **Goal:** Find and read the only human-readable file in the 'inhere' directory.
 * **Command used :**
   ```bash
-  ssh bandit0@bandit.labs.overthewire.org -p 2220
+  cd inhere
   ls -la
-  cat readme
+  cat .hidden
   ```
 * **Password:** `********`
-* **Key takeaways:** Specify the SSH port with the `-p` and list file in the current.
+* **Key takeaways:** Hidden files(dotfiles) start with a dot(.) and are not shown by plain ls.
+  Use ls -la (-l for long listing, -a for all files including hidden ones) to spot them
 
 ---
 
 ## Level 4 ➔ Level 5
-* **Goal:** Log into the game  using SSH.
+* **Goal:** Find and read the only human-readable file in the inhere directory
 * **Command used :**
   ```bash
-  ssh bandit0@bandit.labs.overthewire.org -p 2220
-  ls -la
-  cat readme
+  cd inhere
+  file ./-*
+  cat ./-
   ```
 * **Password:** `********`
-* **Key takeaways:** Specify the SSH port with the `-p` and list file in the current.
-
+* **Key takeaways:** File checks actual file types (such as ASCII text vs. binary data) regardless of file name or extension
+  Using ./-* matches dashed filenames in the current directory without letting the shell treat them as flags
 ---
 
 
