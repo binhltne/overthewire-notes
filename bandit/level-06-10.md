@@ -10,7 +10,7 @@
 * **Password:** `********`
 * **Key takeaways:** Use `find /` to search across the entire filesystem starting from the root directory.
   Filter by ownership with `-user` and `-group`, and exact byte size with `-size 33c`.
-  Append 2>/dev/null to discard `Permission denied` error messages (`stderr`) so the matching file path stands out cleanly.
+  `Append 2>/dev/null` to discard `Permission denied` error messages (`stderr`) so the matching file path stands out cleanly.
 
 ---
 
