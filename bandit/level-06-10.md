@@ -42,13 +42,15 @@
 ---
 
 ## Level 9 ➔ Level 10
-* **Mục tiêu:** Trích xuất chuỗi ký tự đọc được (human-readable) đứng sau nhiều dấu `=` trong file nhị phân `data.txt`.
-* **Câu lệnh đã dùng:**
+* **Goal:** find the password in `data.txt` inside one of the few human-readable strings preceded by several `=` characters.
+* **Command used:**
   ```bash
-  # Gợi ý: strings và grep
+  strings data.txt | grep "=="
   ```
 * **Password:** `********`
-* **Kiến thức rút ra:** Dùng `strings` để trích xuất văn bản thô từ file nhị phân hoặc file bị lỗi định dạng.
+* **Key takeaways:** Use `strings` to extract printable text from binary files.
+  Pipe into `grep "=="` to quickly narrow down lines with repeated `=` prefixes.
+* **Tóm tắt (tiếng Việt):** Dùng `strings data.txt` để lọc chuổi đọc được trong file nhị phân, rồi nối pipe (`|`) qua `grep "=="` để tìm dòng mật khẩu có nhiều dấu = đứng trước.
 
 ---
 
