@@ -28,13 +28,16 @@
 ---
 
 ## Level 8 ➔ Level 9
-* **Mục tiêu:** Tìm dòng văn bản chỉ xuất hiện duy nhất 1 lần trong file `data.txt`.
-* **Câu lệnh đã dùng:**
+* **Mục tiêu:** find the only line in `data.txt` that appears exactly once.
+* **Command used:**
   ```bash
-  # Gợi ý: kết hợp sort và uniq -u
+  sort data.txt | uniq -u
   ```
 * **Password:** `********`
-* **Kiến thức rút ra:** Cách dùng đường ống (`|`) kết hợp `sort` và `uniq` (lưu ý `uniq` chỉ lọc được các dòng trùng nằm liền kề nhau nên luôn phải `sort` trước).
+* **Key takeaways:** `uniq` only compares adjacent lines, so you musst `sort` the input first to group identical lines together.
+  Use `|` (pipe) to send `sort`'s output directly into `uniq` without creating temporay files.
+  `-u` prints only unique (non-repeated) lines; `-c` prints occurrence counts for verification.
+* **Tóm tắt (tiếng Việt):** Sắp xếp các dòng trong `data.txt` bằng sort để các dòng trùng đứng cạnh nhau, rồi dùng pipe (`|`) chuyển qua `uniq -u` để lấy đúng dòng chỉ xuất hiện 1 lần (có thể dùng uniq -c để kiểm tra số lần lặp).
 
 ---
 
