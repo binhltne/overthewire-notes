@@ -11,17 +11,19 @@
 * **Key takeaways:** Use `find /` to search across the entire filesystem starting from the root directory.
   Filter by ownership with `-user` and `-group`, and exact byte size with `-size 33c`.
   `Append 2>/dev/null` to discard `Permission denied` error messages (`stderr`) so the matching file path stands out cleanly.
+* **Tóm tắt (tiếng Việt):** Tìm file mật khẩu trên toàn hệ thống (từ `/`) thuộc user `bandit7`, group `bandit6`, kích thước đúng `33` bytes bằng `find / -type f -user bandit 7 -group bandit6 -size 33c 2>/dev/null` (dùng `2>/dev/null` để ẩn lỗi `Permission denied`), sau đó `cat` đường dẫn tìm được.
 
 ---
 
 ## Level 7 ➔ Level 8
-* **Mục tiêu:** Tìm mật khẩu nằm cạnh từ khóa `millionth` trong file `data.txt`.
-* **Câu lệnh đã dùng:**
+* **Goal:** find the password in `data.txt` located next to the word `milionth`.
+* **Command used:**
   ```bash
-  # Gợi ý: grep
+  grep "millionth" data.txt
   ```
 * **Password:** `********`
-* **Kiến thức rút ra:** Lọc chuỗi văn bản theo từ khóa nhanh chóng với lệnh `grep`.
+* **Key takeaway:** Use `grep` to search for specific text patterns inside large files instead of reading everything manually.
+* **Tóm tắt (tiếng Việt):** Lọc dòng chứa từ `millionth` trong `data.txt` bằng `grep` để lấy mật khẩu màn sau nhanh gọn.
 
 ---
 
