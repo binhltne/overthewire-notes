@@ -55,10 +55,12 @@
 ---
 
 ## Level 10 ➔ Level 11
-* **Mục tiêu:** Giải mã dữ liệu đang được mã hóa **Base64** trong file `data.txt`.
-* **Câu lệnh đã dùng:**
+* **Goal:** Decode the Base64-encoded password stored in `data.txt`.
+* **Command used:**
   ```bash
-  # Gợi ý: base64 -d
+  base64 -d data.txt
   ```
 * **Password:** `********`
-* **Kiến thức rút ra:** Nhận diện và giải mã chuỗi Base64 trực tiếp trên terminal Linux.
+* **Key takeaways:** Base64 is an  encoding scheme (not encrytion), so anyone with the right tool can decode it immediately.
+  Use `base64 -d` to decode data from a file or pipe
+* **Tóm tắt (tiếng Việt):** Giải mã dữ liệu Base64 trong `data.txt` bằng `base64 -d data.txt` để lấy mật khẩu màn tiếp theo (nhớ rằng Base64 chỉ là mã hóa định dạng, không phải mã hóa bảo mật).
